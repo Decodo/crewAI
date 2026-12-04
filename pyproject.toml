@@ -39,8 +39,9 @@ dev = [
 
 [project.urls]
 Homepage = "https://decodo.com"
+Documentation = "https://help.decodo.com/docs/crewai"
 Repository = "https://github.com/Decodo/crewAI"
-Documentation = "https://help.decodo.com/docs/introduction"
+"Bug Tracker" = "https://github.com/Decodo/crewAI/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/decodo_crewai"]
